@@ -10,128 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;600&display=swap">
-  <style>
-    html, body {
-      height: 100%;
-      margin: 0;
-      overflow: hidden;
-      overscroll-behavior: none;
-    }
-    body {
-      background: #fafafa;
-      color: #171717;
-      font-family: "Geist", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
-      font-size: 14px;
-      line-height: 1.6;
-      -webkit-font-smoothing: antialiased;
-      -moz-osx-font-smoothing: grayscale;
-      -webkit-text-size-adjust: 100%;
-    }
-    .page {
-      display: flex;
-      height: 100%;
-      overflow-y: auto;
-      overflow-x: hidden;
-      overscroll-behavior-y: none;
-      scrollbar-gutter: stable;
-    }
-    .page-inner {
-      box-sizing: border-box;
-      width: 100%;
-      max-width: 608px;
-      /* auto margins center vertically but still scroll on short screens */
-      margin: auto;
-      padding: 60px 24px;
-    }
-    h2 {
-      font-size: 1em;
-      font-weight: 600;
-    }
-    h2 {
-      margin: 0 0 4px;
-    }
-    p, ul {
-      margin: 0 0 16px;
-    }
-    ul {
-      padding-left: 1.25em;
-    }
-    li::marker {
-      color: #999;
-    }
-    a {
-      color: inherit;
-      text-decoration: underline;
-      text-decoration-thickness: 1px;
-      text-underline-offset: 3px;
-    }
-    a:hover {
-      color: #737373;
-    }
-    hr {
-      border: none;
-      border-top: 1px solid #ddd;
-      margin: 28px 0 20px;
-    }
-    .site-footer nav {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 4px 16px;
-    }
-    .webring {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-    }
-    .webring img {
-      width: 16px;
-      height: 16px;
-      /* white svg -> #171717, matching the link color */
-      filter: brightness(0) invert(0.09);
-      display: block;
-    }
-    .webring a:hover img {
-      /* #737373, matching a:hover */
-      filter: brightness(0) invert(0.45);
-    }
-    .webring a {
-      text-decoration: none;
-      line-height: 1;
-    }
-    @media (max-width: 600px) {
-      .page-inner {
-        padding: 28px 24px;
-      }
-      p, li {
-        text-wrap: pretty;
-      }
-      .site-footer nav {
-        flex-wrap: nowrap;
-        justify-content: center;
-        gap: 0 14px;
-        font-size: 13px;
-        white-space: nowrap;
-      }
-      .site-footer a {
-        padding: 4px 0;
-        display: inline-block;
-      }
-      .webring {
-        gap: 4px;
-      }
-    }
-    @media (max-width: 359px) {
-      .site-footer nav {
-        gap: 0 10px;
-        font-size: 12px;
-      }
-      .webring img {
-        width: 15px;
-        height: 15px;
-      }
-    }
-  </style>
+  <link rel="stylesheet" href="/site.css">
 </head>
 <body>
   <div class="page">
@@ -158,7 +37,8 @@
 
 <footer class="site-footer" role="contentinfo">
   <nav aria-label="Site">
-    <a href="/">Home</a>
+    <a href="/" aria-current="page">Work</a>
+    <a href="/not-work" aria-label="Not work">!Work</a>
     <a href="https://x.com/thezacharyyu" target="_blank">Twitter</a>
     <a href="https://www.linkedin.com/in/zacharyyu/" target="_blank">LinkedIn</a>
     <a href="https://github.com/zach3141592" target="_blank">GitHub</a>
