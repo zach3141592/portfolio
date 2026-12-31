@@ -10,7 +10,7 @@ export default defineConfig({
     rollupOptions: {
       input: {
         main: './index.html',
-        notWork: './not-work.html'
+        sides: './sides.html'
       }
     }
   },
