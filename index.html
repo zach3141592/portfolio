@@ -92,12 +92,15 @@
     .webring img {
       width: 16px;
       height: 16px;
-      filter: brightness(0);
-      opacity: 0.6;
+      /* white svg -> #171717, matching the link color */
+      filter: brightness(0) invert(0.09);
       display: block;
     }
+    .webring a:hover img {
+      /* #737373, matching a:hover */
+      filter: brightness(0) invert(0.45);
+    }
     .webring a {
-      color: #737373;
       text-decoration: none;
       line-height: 1;
     }
